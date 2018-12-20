@@ -1,0 +1,1 @@
+Eksamen i programmering og teknologi, 3. semester, datamatikeruddannelsen.
